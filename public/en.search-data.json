@@ -1,0 +1,1 @@
+{"/Documentation-Template/docs/":{"data":{"":"Bienvenue dans la documentation Hextra."},"title":"Documentation"},"/Documentation-Template/docs/intro/":{"data":{"":"Ceci est une page Hextra. 🎉\ngraph TD; A[Start] --\u003e B{Choix} B --\u003e|Oui| C[Chemin 1] B --\u003e|Non| D[Chemin 2]"},"title":"Introduction"}}

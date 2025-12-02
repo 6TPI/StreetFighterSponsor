@@ -1,0 +1,12 @@
+# Menu principal
+[[main]]
+  name = "Docs"
+  url = "/docs/"
+  weight = 1
+
+# Sidebar — générée automatiquement
+[[sidebar]]
+  name = "Introduction"
+  url = "/docs/intro/"
+  weight = 1
+
